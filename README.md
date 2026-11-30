@@ -6,18 +6,18 @@ See the difference LunarShade makes to Roblox's visuals.
 
 | Without LunarShade | With LunarShade |
 |:---:|:---:|
-| ![Without Shaders](assets/1without.png) | ![With LunarShade](assets/1with.png) |
+| ![Without Shaders](Assets/1without.png) | ![With LunarShade](Assets/1with.png) |
 
 ### Comparison 2
 
 | Without LunarShade | With LunarShade |
 |:---:|:---:|
-| ![Without Shaders](assets/2without.png) | ![With LunarShade](assets/2with.png) |
+| ![Without Shaders](Assets/2without.png) | ![With LunarShade](Assets/2with.png) |
 
 ### Comparison 3
 
 | Without LunarShade | With LunarShade |
 |:---:|:---:|
-| ![Without Shaders](assets/3without.png) | ![With LunarShade](assets/3with.png) |
+| ![Without Shaders](Assets/3without.png) | ![With LunarShade](Assets/3with.png) |
 
 All comparisons show the same scenes with and without LunarShade enabled.
