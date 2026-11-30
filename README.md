@@ -53,10 +53,3 @@ for help and bug reports.
 **[Official Discord Server.](https://discord.gg/SK6Fc6VY2W)**
 
 ---
-
-## Copyright
-
-© 2026 LunarShade. All Rights Reserved.
-
-Developed and maintained by Cailean
-Unauthorized copying, redistribution, or modification is not allowed.
