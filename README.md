@@ -9,7 +9,9 @@ listed down below so u can make suggestions Report bugs or get help
 ## Specs Tested on
 
 I7 4770
+
 RTX 2060
+
 16GB DDR3 1600MHZ
 
 If Your PC is Higher than these Specs
