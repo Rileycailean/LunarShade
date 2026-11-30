@@ -1,6 +1,6 @@
 
 
-# LunarShade Brings back ReShade to Roblox!
+# LunarShade Brings back ReShade to Roblox
 
 I'm Continuously Working on Lunarshade so Feedback is very much needed
 for Stability and other Various things There's also a Discord Server
