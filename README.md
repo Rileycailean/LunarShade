@@ -47,7 +47,9 @@ And Everything Should Work!
 ## Official Discord Server
 
 if u ever need help or bugs
+
 are caused then Join the Discord server
+
 for help and bug reports.
 
 **[Official Discord Server.](https://discord.gg/SK6Fc6VY2W)**
