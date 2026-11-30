@@ -20,8 +20,11 @@ You Should be able to Run Lunarshade
 ## Installation Guide
 
 Install the EXE file provided then go to [Reshade](https://reshade.me/)
+
 And install Reshade onto Lunarshade using DirectX11 
+
 After that Launch Roblox and open a Game And Launch Lunarshade
+
 And Everything Should Work!
 
 ## Comparisons
