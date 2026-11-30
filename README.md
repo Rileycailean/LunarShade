@@ -54,5 +54,5 @@ I will try to Provide Help as Fast as Possible
 For help and bug reports.
 
 **[Official Discord Server.](https://discord.gg/SK6Fc6VY2W)**
-
+:3
 ---
