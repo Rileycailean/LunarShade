@@ -1,66 +1,60 @@
-# LunarShade
 
-LunarShade is a Roblox visual enhancement project designed to transform the overall appearance of Roblox through customizable shader effects and visual enhancements.
 
-Built with performance and customization in mind, LunarShade provides users with a way to personalize their Roblox experience through shader presets, visual adjustments, and an integrated overlay.
+# LunarShade Brings back ReShade to Roblox!
 
-The project aims to make visual customization accessible while maintaining a straightforward installation and configuration process.
+I'm Continuously Working on Lunarshade so Feedback is very much needed
+for Stability and other Various things There's also a Discord Server
+listed down below so u can make suggestions Report bugs or get help
 
-## Features
+## Specs Tested on
 
-- **Shader Support** – Enhance Roblox's visuals with post-processing effects and customizable shader configurations.
-- **Custom Presets** – Use different visual styles to achieve your preferred appearance.
-- **Integrated Overlay** – Access LunarShade's interface without navigating external configuration tools.
-- **Preset Installation** – Install shader presets directly through the interface.
-- **Shader File Installation** – Simplify the installation of shader files and required components.
-- **Automatic Offset Updates** – Retrieve updated offsets through LunarShade's infrastructure.
-- **Performance Considerations** – Designed with responsiveness and minimal input delay in mind.
+I7 4770
+RTX 2060
+16GB DDR3 1600MHZ
 
-## Assets
+If Your PC is Higher than these Specs
+You Should be able to Run Lunarshade
 
-The `Assets` directory contains visual resources used throughout the LunarShade project and its documentation.
+## Installation Guide
 
-This includes screenshots, visual comparisons, graphical resources, and other media showcasing the project's appearance and functionality.
+Install the EXE file provided then go to [Reshade](https://reshade.me/)
+And install Reshade onto Lunarshade using DirectX11 
+After that Launch Roblox and open a Game And Launch Lunarshade
+And Everything Should Work!
 
-### Visual Comparisons
+## Comparisons
 
-Below are three visual comparisons showing Roblox without shaders and with LunarShade enabled.
+### Image 1
 
-Each comparison displays the same scene in both configurations, highlighting differences in lighting, colors, shadows, and overall atmosphere.
-
-### Comparison 1
-
-| Without LunarShade | With LunarShade |
+| Without | With |
 |:---:|:---:|
-| ![Without Shaders](Assets/1without.png) | ![With LunarShade](Assets/1with.png) |
+| ![Without](Assets/1without.png) | ![With](Assets/1with.png) |
 
-### Comparison 2
+### Image 2
 
-| Without LunarShade | With LunarShade |
+| Without | With |
 |:---:|:---:|
-| ![Without Shaders](Assets/2without.png) | ![With LunarShade](Assets/2with.png) |
+| ![Without](Assets/2without.png) | ![With](Assets/2with.png) |
 
-### Comparison 3
+### Image 3
 
-| Without LunarShade | With LunarShade |
+| Without | With |
 |:---:|:---:|
-| ![Without Shaders](Assets/3without.png) | ![With LunarShade](Assets/3with.png) |
+| ![Without](Assets/3without.png) | ![With](Assets/3with.png) |
 
-## Asset Organization
+## Official Discord Server
 
-| File | Description |
-|---|---|
-| `1with.png` | First comparison with LunarShade enabled |
-| `1without.png` | First comparison without shaders |
-| `2with.png` | Second comparison with LunarShade enabled |
-| `2without.png` | Second comparison without shaders |
-| `3with.png` | Third comparison with LunarShade enabled |
-| `3without.png` | Third comparison without shaders |
+if u ever need help or bugs
+are caused then Join the Discord server
+for help and bug reports.
 
-All visual assets are stored locally within the repository to keep documentation and project resources organized.
+**[Official Discord Server.](https://discord.gg/SK6Fc6VY2W)**
 
-## Project Goals
+---
 
-LunarShade aims to provide a simple and accessible approach to Roblox visual customization, combining shader support, preset management, and an integrated user interface into one project.
+## Copyright
 
-The project continues to evolve through updates, improvements, and community feedback.
+© 2026 LunarShade. All Rights Reserved.
+
+Developed and maintained by Cailean
+Unauthorized copying, redistribution, or modification is not allowed.
