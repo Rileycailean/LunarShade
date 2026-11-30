@@ -46,11 +46,12 @@ And Everything Should Work!
 
 ## Official Discord Server
 
-if u ever need help or bugs
+If u ever need help with Bugs Or Issues
 
-are caused then Join the Discord server
+Then Join the Discord server
+I will try to Provide Help as Fast as Possible
 
-for help and bug reports.
+For help and bug reports.
 
 **[Official Discord Server.](https://discord.gg/SK6Fc6VY2W)**
 
