@@ -1,9 +1,22 @@
-## Copyright
+## License & Copyright
 
 © 2026 LunarShade. All Rights Reserved.
 
-Developed and maintained by Cailean
+Developed and maintained by Cailean.
 
-Unauthorized copying, redistribution, or modification is not allowed.
-Stealing source code is Prohibited and will Result in a DMCA
-Do NOT Reupload This Software it WILL Result in a DMCA Takedown
+LunarShade is proprietary software. All code, assets, branding, and other materials in this project are the property of LunarShade and its developer.
+
+### What you can't do
+
+- Copy, modify, or create derivative versions of LunarShade
+- Redistribute, mirror, or reupload LunarShade anywhere, including other websites, file hosts, and Discord servers
+- Use any part of the source code in your own projects
+- Sell LunarShade or include it in paid bundles or services
+- Remove or change the credits, name, or branding
+- Reverse engineer or decompile LunarShade
+
+Unauthorized copying, redistribution, or reuse of LunarShade or its source code may result in a DMCA takedown and other action under applicable law.
+
+### Third-party software
+
+LunarShade works with [ReShade](https://reshade.me/), which is a separate project with its own license and is not owned by LunarShade. LunarShade is an independent project and is not affiliated with or endorsed by Roblox Corporation or ReShade.
