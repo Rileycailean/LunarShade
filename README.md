@@ -19,8 +19,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/YOUR-USERNAME/LunarShade?style=flat-square&label=release" alt="Release">
-  <img src="https://img.shields.io/github/downloads/YOUR-USERNAME/LunarShade/total?style=flat-square&label=downloads" alt="Downloads">
+  <img src="https://img.shields.io/github/v/release/rileycailean/LunarShade?style=flat-square&label=release" alt="Release">
+  <img src="https://img.shields.io/github/downloads/rileycailean/LunarShade/total?style=flat-square&label=downloads" alt="Downloads">
   <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square" alt="Platform: Windows">
   <img src="https://img.shields.io/badge/made%20for-Roblox-6c5ce7?style=flat-square" alt="Made for Roblox">
 </p>
