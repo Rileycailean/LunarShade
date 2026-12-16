@@ -22,8 +22,9 @@
   <img src="https://img.shields.io/github/v/release/rileycailean/LunarShade?style=flat-square&label=release" alt="Release">
   <img src="https://img.shields.io/github/downloads/rileycailean/LunarShade/total?style=flat-square&label=downloads" alt="Downloads">
   <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=flat-square" alt="Platform: Windows">
+<a href="https://lunarshade.pages.dev" target="_blank">
   <img src="https://img.shields.io/badge/made%20for-Roblox-6c5ce7?style=flat-square" alt="Made for Roblox">
-</p>
+</a>
 
 <p align="center">
   <a href="#about">About</a> ·
