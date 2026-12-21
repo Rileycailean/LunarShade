@@ -1,23 +1,90 @@
-## License & Copyright
+# LUNARSHADE PROPRIETARY SOFTWARE LICENSE
 
-© 2026 LunarShade. All Rights Reserved.
+**Copyright © 2026 Cailean. All Rights Reserved.**
 
 Developed and maintained by Cailean.
 
-LunarShade is proprietary software. All code, assets, branding, and other materials in this project are the property of LunarShade and its developer.
+LunarShade ("the Software") is proprietary, closed-source software. All rights, title, and interest in the Software, including its original source code, compiled binaries, visual assets, designs, branding, documentation, and associated materials, remain the exclusive property of their respective copyright holder.
 
-### What you can't do
+By downloading, installing, or using LunarShade, you agree to the terms and conditions of this license.
 
-- Copy, modify, or create derivative versions of LunarShade
-- Redistribute, mirror, or reupload LunarShade anywhere, including other websites, file hosts, and Discord servers
-- Use any part of the source code in your own projects
-- Sell LunarShade or include it in paid bundles or services
-- Remove or change the credits, name, or branding
-- Reverse engineer or decompile LunarShade
-- Using LunarShade for AI training such as making unauthorized Ports
+## 1. Grant of License
 
-Unauthorized copying, redistribution, or reuse of LunarShade or its source code may result in a DMCA takedown and other action under applicable law.
+Subject to compliance with this license, users are granted a limited, personal, non-exclusive, non-transferable, and revocable right to use officially distributed versions of LunarShade for personal, non-commercial purposes.
 
-### Third-party software
+This license does not grant ownership of the Software or any rights to its underlying source code, intellectual property, or proprietary materials.
 
-LunarShade works with [ReShade](https://reshade.me/), which is a separate project with its own license and is not owned by LunarShade. LunarShade is an independent project and is not affiliated with or endorsed by Roblox Corporation or ReShade.
+## 2. Restrictions
+
+Unless explicitly authorized in writing by the copyright holder, you are strictly prohibited from:
+
+- Copying, modifying, adapting, or creating derivative works of LunarShade.
+- Redistributing, mirroring, reuploading, or republishing LunarShade, including its compiled releases.
+- Accessing, obtaining, publishing, sharing, or distributing proprietary source code without authorization.
+- Reusing any portion of LunarShade's original source code, assets, or protected materials in other projects.
+- Selling, sublicensing, commercially distributing, or incorporating LunarShade into paid products, bundles, or services.
+- Removing, altering, or misrepresenting copyright notices, credits, branding, or ownership information.
+- Creating or distributing unauthorized ports, clones, modified versions, or derivative implementations of LunarShade.
+- Using LunarShade's proprietary source code, assets, or other protected materials for AI training or the development of unauthorized competing products.
+
+## 3. Intellectual Property
+
+All intellectual property rights associated with LunarShade remain with the copyright holder.
+
+No rights or permissions shall be implied through possession, download, installation, or use of the Software beyond those expressly granted by this license.
+
+## 4. Reverse Engineering
+
+To the extent permitted by applicable law, reverse engineering, decompilation, disassembly, or other attempts to derive the underlying source code of LunarShade are prohibited without prior written authorization.
+
+Nothing in this section restricts activities that cannot lawfully be prohibited under applicable Dutch or European Union law.
+
+## 5. Third-Party Software
+
+LunarShade may incorporate, interact with, or depend upon third-party software and libraries.
+
+In particular, LunarShade works with [ReShade](https://reshade.me/), an independent project that is not owned by or affiliated with LunarShade.
+
+All third-party components remain subject to their respective licenses and copyright terms. This license does not supersede or modify those terms.
+
+LunarShade is an independent project and is not affiliated with, endorsed by, sponsored by, or officially associated with Roblox Corporation or the ReShade developers.
+
+## 6. Termination
+
+Any permissions granted under this license shall automatically terminate upon a material violation of its terms, subject to applicable law.
+
+Upon termination, the user must cease all activities relying on the terminated permissions.
+
+## 7. Disclaimer of Warranty
+
+LunarShade is provided "AS IS", without warranties of any kind, express or implied, to the maximum extent permitted by applicable law.
+
+The copyright holder does not guarantee uninterrupted operation, error-free performance, or compatibility with all hardware and software configurations.
+
+Nothing in this section excludes or limits liability where such exclusion or limitation is prohibited by law.
+
+## 8. Limitation of Liability
+
+To the maximum extent permitted by applicable law, the copyright holder shall not be liable for indirect, incidental, or consequential damages arising from the use or inability to use the Software.
+
+Nothing in this section limits liability that cannot legally be excluded under applicable law.
+
+## 9. Applicable Law
+
+This license shall be governed by the laws of the Netherlands, subject to mandatory applicable European Union law.
+
+Any disputes arising from this license shall be submitted to the competent courts in accordance with applicable jurisdictional rules.
+
+## 10. Final Provisions
+
+If any provision of this license is determined to be invalid or unenforceable, the remaining provisions shall remain in effect to the fullest extent permitted by law.
+
+Any additional permissions or exceptions must be explicitly granted in writing by the copyright holder.
+
+The copyright holder reserves the right to publish revised versions of this license for future releases of LunarShade.
+
+---
+
+**Copyright © 2026 Cailean. All Rights Reserved.**
+
+**LunarShade — Proprietary Closed-Source Software.**
